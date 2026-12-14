@@ -1,0 +1,60 @@
+meter_name,Compteur électrique
+grid_supply,Réseau du magasin
+grid_short,Énergie insuffisante
+pool,Réserve {0} / {1} kJ
+pending,À collecter {0} kJ
+direct,Charge directe réservée : {0} kJ · Batteries : {1}
+usage,Consommation prévue cette nuit {0} kJ
+last,Nuit passée · Production {0} / Consommation {1} / Solde {2} kJ
+low,Réserve faible. Éteignez des appareils ou retirez leurs batteries.
+open_hint,Double-cliquez pour consulter le bilan ou collecter l’énergie.
+drag_hint,Glissez sur l’une de vos batteries pour la charger depuis le réseau.
+battery_grid,Reliée au réseau du magasin
+battery_direct,Charge directe réservée de {0} kJ. Lancez une collecte manuelle pour la récupérer.
+battery_foreign,Cette batterie ne vous appartient pas et reste hors réseau.
+chart,Bilan quotidien (kJ)
+day,Jour {0}
+generated,Production
+spent,Consommation
+net,Solde
+no_history,Le bilan s’affichera après la première nuit.
+collect,Tout collecter
+collected,Énergie collectée : {0} kJ
+uninstall,Préparer le retrait du mod
+uninstall_title,Rendre l’énergie aux batteries ?
+uninstall_info,"Après le bilan de cette nuit, chaque batterie installée recevra jusqu’à 80 kJ. Le reste sera réparti au prorata entre les batteries de réserve, puis servira à compléter la charge des batteries installées. L’excédent ne pourra pas être restitué. Une fois la partie sauvegardée, vous pourrez désactiver le mod."
+confirm,Confirmer la préparation
+cancel,Annuler
+undo,Annuler la préparation
+queued,L’énergie sera restituée après le bilan de cette nuit.
+returned,"Énergie restituée : {0} kJ. Reste : {1} kJ. Une fois la sauvegarde confirmée, vous pouvez quitter le jeu et désactiver le mod."
+resume,Reconnecter au réseau
+close,Fermer
+balance,Solde prévu : {0} kJ
+history_note,La production couvre les apports nocturnes au réseau. La consommation inclut les prélèvements réels des appareils jour et nuit. Hors charge directe et collecte.
+prev,Précédent
+next,Suivant
+today,Aujourd’hui
+today_spent,Consommation du jour : {0} kJ
+grid_blue,Barres bleues
+grid_actual,Charge réelle
+help_title,Mode d’emploi
+help_button,Aide
+help_start,"Laissez une batterie dans chaque machine, même vide. Le magasin partage l’énergie, mais il faut toujours des chargeurs ou d’autres sources de courant."
+help_icons,L’éclair bleu et les barres bleues pleines indiquent la connexion au réseau. Le bouton des barres affiche la charge réelle.
+help_actions,Double-cliquez sur le compteur pour voir le bilan. Glissez-le sur une batterie rechargeable à vous pour la charger avant la vente. « Tout collecter » récupère aussi cette charge.
+help_night,"À la fermeture, regardez la ligne avec l’éclair. Si elle est rouge, éteignez des appareils ou retirez leurs batteries. Tout surplus au-delà de la capacité est perdu."
+help_remove,"Dans le compteur, choisissez « Préparer le retrait du mod » et confirmez. Passez une nuit et attendez la sauvegarde avant de désactiver le mod."
+help_back,Retour
+welcome,Vous avez reçu le Compteur électrique. Double-cliquez sur le bordereau pour rouvrir le panneau et son mode d’emploi.
+wall_open,Cliquez pour ouvrir le tableau de bord électrique
+wall_night,Ce soir
+wall_last,Hier soir
+reactor_capacity,Capacité du réseau +{0} kJ
+reactor_grid,La charge du réacteur rejoint le réseau. Les transformateurs de courant restent payants et ne puisent pas dans le réacteur.
+wall_summary,Réserve
+help_wall,"Cliquez en bas à gauche pour ouvrir le tableau de bord. L’éclair vert indique l’apport au réseau la nuit passée, l’orange la consommation prévue cette nuit. La barre orange montre sa part de la réserve."
+wall_charged,Énergie reçue la nuit passée {0} kJ
+help_reactor,Votre micro-réacteur nucléaire improvisé ajoute sa charge et sa capacité au réseau. Les transformateurs de courant sont facturés à part.
+wall_ratio,Prévu cette nuit {0} / Réserve {1} kJ
+reactor_care,"Au-dessus de 25 d’intégrité, le réacteur alimente le magasin et stocke de l’énergie. À 0, il explose. La ferraille restaure 60 points, les déchets 30 mais réduisent le maximum. Améliorez-le avec des composants électroniques et augmentez sa capacité avec des batteries."

@@ -1,0 +1,60 @@
+meter_name,Contatore elettrico
+grid_supply,Rete del negozio
+grid_short,Energia insufficiente
+pool,Riserva {0} / {1} kJ
+pending,Da raccogliere {0} kJ
+direct,Carica diretta riservata {0} kJ · Batterie {1}
+usage,Consumo previsto stanotte {0} kJ
+last,Ieri notte · Produzione {0} / Consumo {1} / Saldo {2} kJ
+low,Energia in esaurimento. Spegni alcuni dispositivi o togli le batterie.
+open_hint,Fai doppio clic per vedere il bilancio o raccogliere energia.
+drag_hint,Trascina il contatore su una tua batteria per caricarla dalla rete.
+battery_grid,Collegata alla rete del negozio
+battery_direct,Carica diretta riservata di {0} kJ. Puoi recuperarla con la raccolta manuale.
+battery_foreign,Questa batteria non è tua e resta scollegata.
+chart,Bilancio giornaliero (kJ)
+day,Giorno {0}
+generated,Produzione
+spent,Consumo
+net,Saldo
+no_history,Il bilancio sarà disponibile dopo la prima notte.
+collect,Raccogli tutta l’energia
+collected,Hai raccolto {0} kJ
+uninstall,Prepara disinstallazione
+uninstall_title,Restituire energia alle batterie?
+uninstall_info,"Dopo il consueto bilancio di stanotte, ogni batteria installata riceverà fino a 80 kJ. L’energia restante verrà ripartita in proporzione tra le batterie di scorta, poi servirà a completare la carica di quelle installate. Non sarà possibile restituire l’energia in eccesso. Dopo il salvataggio potrai disattivare la mod."
+confirm,Conferma preparazione
+cancel,Annulla
+undo,Annulla preparazione
+queued,L’energia verrà restituita dopo il bilancio di stanotte.
+returned,"Energia restituita: {0} kJ. Restano {1} kJ. Una volta verificato il salvataggio, puoi uscire e disattivare la mod."
+resume,Ricollega alla rete
+close,Chiudi
+balance,Saldo previsto {0} kJ
+history_note,La produzione include solo la nuova energia immessa in rete di notte. Il consumo misura il prelievo effettivo dei dispositivi di giorno e di notte. Sono escluse le cariche dirette e la raccolta.
+prev,Indietro
+next,Avanti
+today,Oggi
+today_spent,Consumo di oggi {0} kJ
+grid_blue,Barre blu
+grid_actual,Carica reale
+help_title,Come usare il contatore
+help_button,Aiuto
+help_start,"Lascia una batteria nello slot di ogni macchina. Va bene anche se è scarica. L’energia è condivisa in tutto il negozio, ma servono ancora caricabatterie o altre fonti."
+help_icons,Il fulmine blu e le barre blu piene indicano il collegamento alla rete. Premi il pulsante delle barre per vedere la carica reale.
+help_actions,Fai doppio clic sul contatore per il bilancio. Trascinalo su una tua batteria ricaricabile per caricarla prima di venderla. «Raccogli tutta l’energia» recupera anche questa carica.
+help_night,"Alla chiusura controlla la riga del fulmine. Se è rossa, manca energia. Spegni alcuni dispositivi o togli le batterie. L’energia oltre la capacità va persa."
+help_remove,Nel contatore scegli «Prepara disinstallazione» e conferma. Passa una notte e attendi il salvataggio prima di disattivare la mod.
+help_back,Indietro
+welcome,Hai ricevuto il contatore elettrico. Fai doppio clic sulla ricevuta per riaprire il pannello e la guida.
+wall_open,Fai clic per aprire il pannello elettrico
+wall_night,Stanotte
+wall_last,Ieri notte
+reactor_capacity,Capacità della rete +{0} kJ
+reactor_grid,La carica del reattore passa alla rete in automatico. I convertitori di corrente non possono usarla e costano quanto prima.
+wall_summary,Riserva
+help_wall,"Apri il pannello dal display in basso a sinistra. Il fulmine verde mostra l’energia ricevuta ieri notte, quello arancione il consumo previsto per stanotte. La barra arancione ne mostra la quota sulla riserva."
+wall_charged,Energia ricevuta ieri notte {0} kJ
+help_reactor,Il tuo microreattore nucleare improvvisato aggiunge carica e capacità alla rete. I convertitori di corrente si pagano a parte.
+wall_ratio,Stima per stanotte {0} / Riserva {1} kJ
+reactor_care,"Con integrità superiore a 25, il reattore alimenta il negozio e accumula energia. A 0 esplode. I rottami metallici ripristinano 60 punti, i rifiuti 30 ma riducono il massimo. Usa componenti elettronici per i potenziamenti e celle energetiche per aumentare la capacità."

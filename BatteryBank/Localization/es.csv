@@ -1,0 +1,60 @@
+meter_name,Contador eléctrico
+grid_supply,Red de la tienda
+grid_short,Falta energía
+pool,Reserva {0} / {1} kJ
+pending,Por recoger {0} kJ
+direct,Carga directa reservada {0} kJ · Baterías {1}
+usage,Consumo previsto esta noche {0} kJ
+last,Anoche · Generación {0} / Consumo {1} / Balance {2} kJ
+low,Queda poca energía. Apaga algunos aparatos o quítales las baterías.
+open_hint,Haz doble clic para ver el balance o recoger energía.
+drag_hint,Arrastra el contador a una batería tuya para cargarla desde la red.
+battery_grid,Conectada a la red de la tienda
+battery_direct,Carga directa de {0} kJ en reserva. Recógela manualmente para recuperarla.
+battery_foreign,Esta batería no es tuya y queda fuera de la red.
+chart,Balance diario (kJ)
+day,Día {0}
+generated,Generación
+spent,Consumo
+net,Balance
+no_history,Verás el balance tras la primera noche.
+collect,Recoger toda la energía
+collected,Has recogido {0} kJ
+uninstall,Preparar desinstalación
+uninstall_title,¿Devolver energía a las baterías?
+uninstall_info,"Tras el cierre de esta noche, cada batería instalada recibirá hasta 80 kJ. El resto se repartirá proporcionalmente entre las baterías de repuesto. Si sobra energía, se completará la carga de las instaladas. No se podrá devolver lo que exceda la capacidad disponible. Tras guardar la partida, podrás desactivar el mod."
+confirm,Confirmar preparación
+cancel,Cancelar
+undo,Cancelar preparación
+queued,La energía se devolverá tras el cierre de esta noche.
+returned,"Has devuelto {0} kJ. Quedan {1} kJ. Una vez guardada la partida, puedes salir y desactivar el mod."
+resume,Reconectar la red
+close,Cerrar
+balance,Saldo previsto {0} kJ
+history_note,La generación solo incluye la energía nueva que entra en la red por la noche. El consumo mide el gasto real de los aparatos día y noche. Se excluyen la carga directa y la recogida.
+prev,Anterior
+next,Siguiente
+today,Hoy
+today_spent,Consumo de hoy {0} kJ
+grid_blue,Barras azules
+grid_actual,Carga real
+help_title,Cómo usar el contador
+help_button,Ayuda
+help_start,"Deja una batería en la ranura de cada máquina. Sirve incluso vacía. La tienda comparte la energía, pero sigues necesitando cargadores u otras fuentes."
+help_icons,El rayo azul y las barras azules llenas indican conexión a la red. Pulsa el botón de las barras para ver la carga real.
+help_actions,Haz doble clic en el contador para ver el balance. Arrástralo a una batería recargable tuya para cargarla antes de venderla. «Recoger toda la energía» también recupera esa carga.
+help_night,"Al cerrar, revisa la fila del rayo. Si está en rojo, falta energía. Apaga algunos aparatos o retira sus baterías. La energía que exceda la capacidad se pierde."
+help_remove,"En el contador, elige «Preparar desinstalación» y confirma. Pasa una noche y espera a que se guarde la partida antes de desactivar el mod."
+help_back,Volver
+welcome,Has recibido el contador eléctrico. Haz doble clic en el recibo para volver a abrir el panel y la guía.
+wall_open,Haz clic para abrir el panel eléctrico
+wall_night,Esta noche
+wall_last,Anoche
+reactor_capacity,Capacidad de la red +{0} kJ
+reactor_grid,La carga del reactor pasa automáticamente a la red. Los transformadores no pueden usarla y se siguen cobrando como siempre.
+wall_summary,Reserva
+help_wall,Pulsa la pantalla inferior izquierda para abrir el panel. El rayo verde indica la energía recibida anoche y el naranja el consumo previsto esta noche. La barra naranja muestra su parte de la reserva.
+wall_charged,Energía recibida anoche {0} kJ
+help_reactor,Tu microrreactor nuclear improvisado aporta su carga y capacidad a la red. Los transformadores se cobran aparte.
+wall_ratio,Previsión para esta noche {0} / Reserva {1} kJ
+reactor_care,"Con más de 25 de integridad, el reactor alimenta la tienda y almacena energía. Al llegar a 0, explota. La ferralla restaura 60 puntos y la chatarra 30, pero reduce el máximo. Usa componentes electrónicos para mejorarlo y baterías para ampliar su capacidad."

@@ -1,0 +1,60 @@
+meter_name,Licznik energii
+grid_supply,Sieć sklepu
+grid_short,Za mało energii
+pool,Zapas {0} / {1} kJ
+pending,Do zebrania {0} kJ
+direct,Ładowanie bezpośrednie · Rezerwa {0} kJ · Baterie {1}
+usage,Przewidywane zużycie tej nocy {0} kJ
+last,Ostatnia noc · Produkcja {0} / Zużycie {1} / Bilans {2} kJ
+low,Mały zapas energii. Wyłącz część urządzeń lub wyjmij z nich baterie.
+open_hint,"Kliknij dwukrotnie, by zobaczyć bilans lub zebrać energię."
+drag_hint,"Przeciągnij licznik na własną baterię, aby naładować ją z sieci."
+battery_grid,Podłączona do sieci sklepu
+battery_direct,Rezerwa z ładowania bezpośredniego: {0} kJ. Można ją zebrać ręcznie.
+battery_foreign,Ta bateria nie należy do ciebie i pozostaje poza siecią.
+chart,Bilans dzienny (kJ)
+day,Dzień {0}
+generated,Produkcja
+spent,Zużycie
+net,Bilans
+no_history,Bilans pojawi się po pierwszej nocy.
+collect,Zbierz całą energię
+collected,Zebrano {0} kJ
+uninstall,Przygotuj odinstalowanie
+uninstall_title,Zwrócić energię do baterii?
+uninstall_info,"Po dzisiejszym rozliczeniu nocnym każda bateria w urządzeniu otrzyma do 80 kJ. Reszta energii zostanie rozdzielona proporcjonalnie między zapasowe baterie, a nadwyżka doładuje baterie w urządzeniach. Energii przekraczającej dostępną pojemność nie da się zwrócić. Po zapisaniu gry można wyłączyć mod."
+confirm,Potwierdź przygotowanie
+cancel,Anuluj
+undo,Anuluj przygotowanie
+queued,Energia wróci do baterii po nocnym rozliczeniu.
+returned,"Zwrócono {0} kJ. Pozostało {1} kJ. Po upewnieniu się, że gra została zapisana, możesz wyjść i wyłączyć mod."
+resume,Podłącz ponownie
+close,Zamknij
+balance,Przewidywany zapas {0} kJ
+history_note,Produkcja obejmuje tylko nową energię wprowadzoną do sieci nocą. Zużycie to faktyczny pobór urządzeń w dzień i w nocy. Ładowanie bezpośrednie i zbieranie energii są pomijane.
+prev,Wstecz
+next,Dalej
+today,Dzisiaj
+today_spent,Zużycie dzisiaj {0} kJ
+grid_blue,Niebieskie paski
+grid_actual,Stan faktyczny
+help_title,Jak używać licznika
+help_button,Pomoc
+help_start,"Zostaw baterię w gnieździe każdej maszyny. Może być nawet pusta. Cały sklep korzysta ze wspólnego zapasu energii, ale nadal potrzebujesz ładowarek lub innych źródeł zasilania."
+help_icons,"Niebieska błyskawica i pełne niebieskie paski oznaczają połączenie z siecią. Kliknij przycisk pasków, aby zobaczyć rzeczywisty poziom naładowania."
+help_actions,"Kliknij licznik dwa razy, aby zobaczyć bilans. Przeciągnij go na swój akumulator, by naładować go przed sprzedażą. Opcja „Zbierz całą energię” odzyskuje również ten ładunek."
+help_night,Przy zamykaniu sklepu sprawdź wiersz z błyskawicą. Czerwony kolor oznacza brak energii. Wyłącz część urządzeń lub wyjmij baterie. Energia ponad limit przepada.
+help_remove,"Na liczniku wybierz „Przygotuj odinstalowanie” i potwierdź. Prześpij jedną noc i poczekaj na zapis gry, zanim wyłączysz mod."
+help_back,Wróć
+welcome,"Masz już licznik energii. Kliknij dwukrotnie kwit, aby ponownie otworzyć panel i instrukcję."
+wall_open,"Kliknij, aby otworzyć panel energii"
+wall_night,Dziś w nocy
+wall_last,Miniona noc
+reactor_capacity,Pojemność sieci +{0} kJ
+reactor_grid,Energia z reaktora trafia automatycznie do sieci. Przetwornice nie mogą z niej korzystać i nadal wymagają opłaty.
+wall_summary,Zapas
+help_wall,"Kliknij ekran w lewym dolnym rogu, by otworzyć panel. Zielona błyskawica pokazuje nocny dopływ energii do sieci, pomarańczowa prognozę zużycia na tę noc. Pomarańczowy pasek to udział zużycia w zapasie."
+wall_charged,Do sieci trafiło w nocy {0} kJ
+help_reactor,Twój prowizoryczny mikroreaktor jądrowy zasila sieć zgromadzoną energią i zwiększa jej pojemność. Za przetwornice płacisz osobno.
+wall_ratio,Prognoza na tę noc {0} / Zapas {1} kJ
+reactor_care,"Przy stabilności powyżej 25 reaktor zasila sklep i gromadzi energię. Przy 0 wybucha. Złom przywraca 60 pkt, a szrot 30, lecz obniża maksymalną stabilność. Części elektroniczne służą do ulepszeń, a ogniwa energetyczne zwiększają pojemność."

@@ -1,0 +1,60 @@
+meter_name,Medidor de energia
+grid_supply,Rede da loja
+grid_short,Energia insuficiente
+pool,Reserva {0} / {1} kJ
+pending,A coletar {0} kJ
+direct,Carga direta reservada {0} kJ · Baterias {1}
+usage,Consumo previsto para esta noite {0} kJ
+last,Ontem à noite · Geração {0} / Consumo {1} / Saldo {2} kJ
+low,Pouca energia. Desligue alguns aparelhos ou retire as baterias deles.
+open_hint,Clique duas vezes para ver o balanço ou coletar energia.
+drag_hint,Arraste o medidor até uma bateria sua para carregá-la pela rede.
+battery_grid,Conectada à rede da loja
+battery_direct,Carga direta de {0} kJ reservada. Faça uma coleta manual para recuperá-la.
+battery_foreign,Esta bateria não é sua e fica fora da rede.
+chart,Balanço diário (kJ)
+day,Dia {0}
+generated,Geração
+spent,Consumo
+net,Saldo
+no_history,O balanço aparecerá após a primeira noite.
+collect,Coletar toda a energia
+collected,Você coletou {0} kJ
+uninstall,Preparar desinstalação
+uninstall_title,Devolver energia às baterias?
+uninstall_info,"Após o fechamento desta noite, cada bateria instalada receberá até 80 kJ. O restante será distribuído proporcionalmente entre as baterias de reserva. Se sobrar energia, ela completará a carga das instaladas. Não será possível devolver o que ultrapassar a capacidade disponível. Após salvar o jogo, você poderá desativar o mod."
+confirm,Confirmar preparação
+cancel,Cancelar
+undo,Cancelar preparação
+queued,A energia será devolvida após o fechamento desta noite.
+returned,Foram devolvidos {0} kJ. Restam {1} kJ. Confira se o jogo foi salvo antes de sair e desativar o mod.
+resume,Reconectar à rede
+close,Fechar
+balance,Saldo previsto {0} kJ
+history_note,A geração só inclui a energia nova que entra na rede à noite. O consumo mede o gasto real dos aparelhos de dia e de noite. Cargas diretas e coletas ficam de fora.
+prev,Anterior
+next,Próxima
+today,Hoje
+today_spent,Consumo de hoje {0} kJ
+grid_blue,Barras azuis
+grid_actual,Carga real
+help_title,Como usar o medidor
+help_button,Ajuda
+help_start,"Deixe uma bateria no encaixe de cada máquina. Até uma bateria vazia serve. A loja compartilha a energia, mas ainda precisa de carregadores ou outras fontes."
+help_icons,O raio azul e as barras azuis cheias indicam conexão à rede. Use o botão das barras para ver a carga real.
+help_actions,Clique duas vezes no medidor para ver o balanço. Arraste-o até uma bateria recarregável sua para carregá-la antes da venda. “Coletar toda a energia” também recupera essa carga.
+help_night,"Ao fechar a loja, confira a linha com o raio. Se estiver vermelha, falta energia. Desligue alguns aparelhos ou retire as baterias. A energia acima da capacidade se perde."
+help_remove,"No medidor, escolha “Preparar desinstalação” e confirme. Passe uma noite e espere o jogo salvar antes de desativar o mod."
+help_back,Voltar
+welcome,Você recebeu o medidor de energia. Clique duas vezes no recibo para reabrir o painel e este guia.
+wall_open,Clique para abrir o painel de energia
+wall_night,Esta noite
+wall_last,Ontem à noite
+reactor_capacity,Capacidade da rede +{0} kJ
+reactor_grid,A carga do reator vai direto para a rede. Os conversores de corrente não podem usá-la e continuam com a cobrança normal.
+wall_summary,Reserva
+help_wall,"Clique no visor embaixo à esquerda para abrir o painel. O raio verde mostra a energia recebida na noite passada e o laranja, o consumo previsto para esta noite. A barra laranja mostra sua parte na reserva."
+wall_charged,Energia recebida ontem à noite {0} kJ
+help_reactor,Seu microrreator nuclear improvisado soma a carga e a capacidade à rede. Os conversores de corrente são cobrados à parte.
+wall_ratio,Previsão para esta noite {0} / Reserva {1} kJ
+reactor_care,"Com integridade acima de 25, o reator alimenta a loja e armazena energia. Ao chegar a 0, explode. Sucata de metal restaura 60 pontos. Lixo restaura 30, mas reduz o máximo. Use componentes eletrônicos para melhorias e células de energia para ampliar a capacidade."

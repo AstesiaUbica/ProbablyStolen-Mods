@@ -1,0 +1,60 @@
+meter_name,Stromzähler
+grid_supply,Stromversorgung
+grid_short,Zu wenig Strom
+pool,Gespeichert {0} / {1} kJ
+pending,Abrufbar {0} kJ
+direct,Direktladung reserviert {0} kJ · Akkus {1}
+usage,Bedarf heute Nacht ca. {0} kJ
+last,Letzte Nacht · Erzeugt {0} / Verbraucht {1} / Bilanz {2} kJ
+low,Wenig Reserve. Schalte Geräte aus oder nimm ihre Akkus heraus.
+open_hint,"Doppelklicke, um die Bilanz zu sehen oder Strom einzuspeisen."
+drag_hint,"Ziehe den Zähler auf einen eigenen Akku, um ihn aus dem Netz zu laden."
+battery_grid,Mit dem Ladenstromnetz verbunden
+battery_direct,"Direktladung von {0} kJ reserviert. Manuell einspeisen, um sie zurückzuholen."
+battery_foreign,Dieser Akku gehört dir nicht und bleibt vom Netz getrennt.
+chart,Tagesbilanz (kJ)
+day,Tag {0}
+generated,Erzeugt
+spent,Verbraucht
+net,Bilanz
+no_history,Die Bilanz erscheint nach der ersten Nacht.
+collect,Alle Energie einspeisen
+collected,{0} kJ eingespeist
+uninstall,Deinstallation vorbereiten
+uninstall_title,Energie in die Akkus zurückspeisen?
+uninstall_info,"Nach der heutigen Nachtabrechnung erhält jeder eingebaute Akku bis zu 80 kJ. Dann werden die Reserveakkus anteilig geladen. Der Rest füllt die eingebauten Akkus auf. Was nicht hineinpasst, kann nicht zurückgegeben werden. Nach dem Speichern kannst du die Mod deaktivieren."
+confirm,Vorbereitung bestätigen
+cancel,Abbrechen
+undo,Vorbereitung abbrechen
+queued,Die Energie wird nach der heutigen Nachtabrechnung zurückgespeist.
+returned,"{0} kJ zurückgespeist, {1} kJ übrig. Sobald das Spiel gespeichert hat, kannst du es beenden und die Mod deaktivieren."
+resume,Netz wieder aktivieren
+close,Schließen
+balance,Erwarteter Rest {0} kJ
+history_note,Erzeugung erfasst nur nachts neu erzeugten Strom im Netz. Beim Verbrauch zählt der tatsächliche Strombezug der Geräte rund um die Uhr. Ohne Direktladung und Rückführung.
+prev,Zurück
+next,Weiter
+today,Heute
+today_spent,Heute verbraucht {0} kJ
+grid_blue,Blaue Balken
+grid_actual,Echter Stand
+help_title,So geht’s
+help_button,Hilfe
+help_start,Lass in jedem Gerät einen Akku im Stromfach. Auch leere Akkus funktionieren. Alle Geräte teilen sich den Strom. Ladegeräte oder andere Stromquellen brauchst du weiterhin.
+help_icons,Ein blauer Blitz und volle blaue Balken zeigen die Netzverbindung. Die Balkentaste schaltet auf den echten Ladestand um.
+help_actions,"Doppelklicke für die Bilanz auf den Zähler. Ziehe ihn auf einen eigenen Akku, um ihn zum Verkauf aufzuladen. „Alle Energie einspeisen“ holt auch diese Ladung zurück."
+help_night,"Achte bei Ladenschluss auf die Zeile mit dem Blitz. Ist sie rot, schalte Geräte aus oder nimm Akkus heraus. Strom über der Speichergrenze geht verloren."
+help_remove,"Wähle am Zähler „Deinstallation vorbereiten“ und bestätige. Schlaf eine Nacht und warte, bis das Spiel gespeichert hat. Dann kannst du die Mod deaktivieren."
+help_back,Zurück
+welcome,"Du hast den Stromzähler erhalten. Doppelklicke auf den Beleg, um das Fenster und die Anleitung wieder zu öffnen."
+wall_open,"Klicken, um die Stromübersicht zu öffnen"
+wall_night,Heute Nacht
+wall_last,Letzte Nacht
+reactor_capacity,Netzkapazität +{0} kJ
+reactor_grid,Reaktorstrom fließt automatisch ins Netz. Stromrichter kosten weiter Credits und nutzen keinen Reaktorstrom.
+wall_summary,Vorrat
+help_wall,"Die Anzeige unten links öffnet die Übersicht. Der grüne Blitz zeigt die Einspeisung der letzten Nacht, der orange den Bedarf für heute Nacht. Der orange Balken zeigt dessen Anteil am Vorrat."
+wall_charged,Letzte Nacht eingespeist {0} kJ
+help_reactor,Dein improvisierter Mikro-Atomreaktor speist seinen Vorrat ins Netz ein und erhöht die Kapazität. Stromrichter werden separat abgerechnet.
+wall_ratio,Bedarf heute Nacht {0} / Vorrat {1} kJ
+reactor_care,"Bei über 25 Stabilität versorgt der Reaktor den Laden und speichert Strom. Bei 0 explodiert er. Metallschrott stellt 60 Punkte wieder her, Müll 30, senkt aber das Maximum. Elektronikteile ermöglichen Upgrades, Energiezellen erhöhen die Kapazität."

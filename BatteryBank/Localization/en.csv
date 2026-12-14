@@ -1,0 +1,60 @@
+meter_name,Shop Power Meter
+grid_supply,Shop power
+grid_short,Low power
+pool,Stored {0} / {1} kJ
+pending,Ready to collect {0} kJ
+direct,Direct charge reserved {0} kJ · Batteries {1}
+usage,Expected use tonight {0} kJ
+last,Last night · Generated {0} / Used {1} / Net {2} kJ
+low,Low reserves. Turn off some devices or remove their batteries.
+open_hint,Double-click to view the power log or collect energy.
+drag_hint,Drag onto one of your batteries to charge it from the grid.
+battery_grid,Connected to the shop grid
+battery_direct,Direct charge reserved · {0} kJ. Collect manually to return it to the grid.
+battery_foreign,This battery belongs to someone else and stays off the grid.
+chart,Daily power log (kJ)
+day,Day {0}
+generated,Generated
+spent,Used
+net,Net
+no_history,The power log starts after your first night.
+collect,Collect all energy
+collected,Collected {0} kJ
+uninstall,Prepare to uninstall
+uninstall_title,Return energy to batteries?
+uninstall_info,"After tonight's usual settlement, each installed battery gets up to 80 kJ. Spare batteries then share the rest proportionally. Any surplus tops up installed batteries. Energy beyond their capacity can't be returned. You can disable the mod once the game saves."
+confirm,Confirm preparation
+cancel,Cancel
+undo,Cancel preparation
+queued,Energy will be returned after tonight's settlement.
+returned,"Returned {0} kJ. Remaining {1} kJ. Once the game has saved, you can quit and disable the mod."
+resume,Reconnect to grid
+close,Close
+balance,Projected balance {0} kJ
+history_note,Generation counts new energy added to the grid overnight. Usage includes what devices draw day and night. Direct charging and collection are excluded.
+prev,Previous
+next,Next
+today,Today
+today_spent,Used today {0} kJ
+grid_blue,Blue bars
+grid_actual,Actual bars
+help_title,Using the power meter
+help_button,Help
+help_start,"Keep a battery in each machine’s power slot. Even an empty one works. The shop shares power, but you still need chargers or other power sources."
+help_icons,A blue bolt and full blue bars show a grid connection. Use the bars button to show actual charge.
+help_actions,Double-click the meter for the power log. Drag it onto your own rechargeable battery to top it up for sale. “Collect all energy” also reclaims direct charges.
+help_night,"Check the lightning row at closing time. If it’s red, turn off some devices or remove their batteries. Energy over capacity is lost."
+help_remove,"Before uninstalling, select “Prepare to uninstall” on the meter and confirm. Sleep one night and wait for the game to save before disabling the mod."
+help_back,Back
+welcome,You received the Shop Power Meter. Double-click the slip to reopen the panel and this guide.
+wall_open,Click to open the power dashboard
+wall_night,Tonight
+wall_last,Last night
+reactor_capacity,Grid capacity +{0} kJ
+reactor_grid,Stored reactor energy goes straight to the grid. Current Converters still cost credits and can’t draw from the reactor.
+wall_summary,Stored
+help_wall,Click the bottom-left display for the dashboard. The green bolt shows last night’s grid input. The orange bolt shows tonight’s expected use and the orange bar its share of stored energy.
+wall_charged,Added last night {0} kJ
+help_reactor,Your Makeshift Micro Nuclear Reactor adds its charge and capacity to the grid. Current Converters are billed separately.
+wall_ratio,Expected tonight {0} / Stored {1} kJ
+reactor_care,"Above 25 integrity, the reactor powers the shop and stores energy. At 0 it explodes. Scrap Metal restores 60 integrity. Junk restores 30 but lowers the maximum. Use Electronic Parts for upgrades and Energy Cells for more capacity."

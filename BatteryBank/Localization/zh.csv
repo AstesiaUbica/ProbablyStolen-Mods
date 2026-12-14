@@ -1,0 +1,60 @@
+meter_name,电力总表
+grid_supply,全店供电
+grid_short,电量不足
+pool,总电量 {0} / {1} kJ
+pending,待收电量 {0} kJ
+direct,直充保留 {0} kJ（{1} 块）
+usage,今晚预计耗电 {0} kJ
+last,昨夜发电 {0} / 耗电 {1} / 净变化 {2} kJ
+low,余量偏低，请关停部分设备或取出电池
+open_hint,双击打开电表，查看收支或收取电量
+drag_hint,拖至自有电池可用电网直充
+battery_grid,已接入全店电网
+battery_direct,直充保留 {0} kJ，手动收电可收回
+battery_foreign,非自有电池，不并网
+chart,每日收支（kJ）
+day,第 {0} 天
+generated,发电
+spent,用电
+net,净变化
+no_history,首次过夜后显示收支记录
+collect,收取全部电量
+collected,已收取 {0} kJ
+uninstall,准备卸载
+uninstall_title,确认返还电量？
+uninstall_info,今晚正常结算后，先向每块设备电池返还最多 80 kJ，再按比例给外部电池充电，最后补满设备电池。超出可充容量的电量将无法返还。保存后可禁用模组。
+confirm,确认卸载准备
+cancel,取消
+undo,取消卸载准备
+queued,今晚结算后自动返还电量
+returned,已返还 {0} kJ，剩余 {1} kJ。确认存档成功后可退出并禁用模组。
+resume,恢复并网
+close,关闭
+balance,预计结余 {0} kJ
+history_note,发电只计夜间新增入网电量，用电含白天与夜间设备实扣。直充和收电不计。
+prev,上一页
+next,下一页
+today,今日
+today_spent,今日已用 {0} kJ
+grid_blue,蓝色满格
+grid_actual,真实格数
+help_title,使用说明
+help_button,帮助
+help_start,将一块电池留在每台机器的供电槽里，空电池也能用。全店共享电量，仍需充电器等设施发电。
+help_icons,蓝色闪电表示并网，蓝色满格表示已连接。点击面板上的格数按钮可切换真实电量。
+help_actions,双击电表查看收支。把电表拖到自有可充电电池上可直充，方便出售。「收取全部电量」也会收回直充电量。
+help_night,收工时看闪电行。红色表示余量不足，请关停部分设备或取出电池。超出容量的电量会损失。
+help_remove,卸载前在电表中选择「准备卸载」，确认后过一夜，等游戏保存成功再禁用。
+help_back,返回
+welcome,已发放电力总表。双击单据可再次打开面板和使用说明。
+wall_open,单击打开电力仪表盘
+wall_night,今晚
+wall_last,昨夜
+reactor_capacity,并网容量 +{0} kJ
+reactor_grid,反应堆储电自动汇入总池。电流转换器按原版付费，无法使用反应堆储电。
+wall_summary,全店储电
+help_wall,单击左下角电量屏打开仪表盘。绿色闪电表示昨夜实际充入电网的电量，橙色闪电表示今晚预计消耗。橙条表示预计消耗占当前储电的比例。
+wall_charged,昨夜充入 {0} kJ
+help_reactor,自有简易微型核反应堆的储电和容量并入电网，电流转换器单独付费。
+wall_ratio,今晚预计用电 {0} / 现有储电 {1} kJ
+reactor_care,完好度超过 25 时为店铺供电并蓄能。降至 0 会爆炸。废金属修复 60 点，垃圾修复 30 点但会降低完好度上限。用电子元件升级，用能量电池扩容。

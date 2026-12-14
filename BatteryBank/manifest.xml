@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>ProbablyStolenBatteryBank</ID>
+  <Name>电力总表 | Shop Power Meter</Name>
+  <Author>XXY</Author>
+  <ModVersion>1.1.2</ModVersion>
+  <Description>全店共享电量。单击店内左下角电量屏查看每日收支。机器仍需插入电池，空电池也能联网。天赋反应堆自动并网，电流转换器单独计费。双击柜台电表查看帮助、收电或准备卸载，拖到电池上直充。
+Shared shop power. Click the lower-left display for daily charts. Keep a battery in each device. Reactor storage feeds the shop grid. Current Converters are billed separately. Double-click the meter for help, collection or removal. Drag it onto a battery to charge it.</Description>
+  <GameVersions>
+    <Version>1.0.1</Version>
+  </GameVersions>
+  <Prerequisites />
+  <Assemblies>
+    <Assembly>ProbablyStolenBatteryBank.dll</Assembly>
+  </Assemblies>
+  <Capabilities />
+</Manifest>
