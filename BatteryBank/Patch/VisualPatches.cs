@@ -31,26 +31,44 @@ namespace PSBatteryBank.Patch
     internal static class ContainerOwnershipPatch
     {
         [HarmonyPostfix]
-        private static void Postfix(GameItem item)
+        private static void Postfix(GameItem item) => RefreshContents(item, false);
+
+        internal static void RefreshContents(GameItem item, bool lockChanged)
         {
-            // 整机或容器交易只会重绘外层物品，内部电池的实际所有权也随之改变。
             if (!Bank.Loaded || item?.parentInventory == null) return;
             try
             {
+                if (lockChanged) Bank.RefreshContainerCapacity();
+                else Bank.Invalidate();
                 if (ReactorHelper.IsReactor(item))
                 {
                     if (ReactorGrid.Connected(item)) Bank.CollectReactors(false);
-                    if (item is GameItemElement reactor) GridVisuals.Refresh(reactor);
-                    return;
                 }
+                if (item is GameItemElement outer) GridVisuals.Refresh(outer);
                 if (item.contentWindow == null) return;
+                // 归属或锁状态变化只会重绘外层物品，嵌套电池需要单独刷新。
                 foreach (var child in item.FindAllChildItems())
                 {
                     if (child is GameItemElement view) GridVisuals.Refresh(view);
                 }
             }
-            catch (Exception ex) { Shell.ModEntry.Log("Grid ownership: " + ex.Message); }
+            catch (Exception ex) { Shell.ModEntry.Log("Grid access: " + ex.Message); }
         }
+    }
+
+    [HarmonyPatch(typeof(LockHelper), nameof(LockHelper.LockUpContainer))]
+    internal static class ContainerLockedPatch
+    {
+        [HarmonyPostfix]
+        private static void Postfix(GameItem gameItem) => ContainerOwnershipPatch.RefreshContents(gameItem, true);
+    }
+
+    [HarmonyPatch(typeof(LockHelper), nameof(LockHelper.UnlockContainer))]
+    internal static class ContainerUnlockedPatch
+    {
+        // 原版开箱可能重抽物品，需在最终内容和子项标记都已更新后刷新。
+        [HarmonyPostfix]
+        private static void Postfix(GameItem item) => ContainerOwnershipPatch.RefreshContents(item, true);
     }
 
     [HarmonyPatch(typeof(EndOfDayUIManager), nameof(EndOfDayUIManager.InitUI))]

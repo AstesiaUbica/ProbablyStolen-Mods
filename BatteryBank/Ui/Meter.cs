@@ -137,7 +137,7 @@ namespace PSBatteryBank.Ui
         }
 
         private static bool CanUse(GameItem item) => Bank.IsCurrent && !Ledger.InNight && IsMeter(item)
-            && GeneralHelper.IsItemEffectivelyOwned(item);
+            && Bank.CanAccess(item);
 
         private static bool CanActivate(GameItem item, GameInventory inventory, SlotMarker slot) => CanUse(item);
 
@@ -168,8 +168,12 @@ namespace PSBatteryBank.Ui
             if (!IsMeter(item))
             {
                 if (!Bank.Loaded || !Bank.IsManaged(item) || Bank.IsHypertech(item)) return;
-                if (!Bank.IsOwnedPower(item)) builder.AddLine(Loc.T("battery_foreign"));
-                else if (Bank.IsDirect(item)) builder.AddLine(Loc.T("battery_direct", Bank.EnergyOf(item)));
+                if (!Bank.IsOwnedPower(item))
+                {
+                    if (!GeneralHelper.IsItemEffectivelyOwned(item)) builder.AddLine(Loc.T("battery_foreign"));
+                    return;
+                }
+                if (Bank.IsDirect(item)) builder.AddLine(Loc.T("battery_direct", Bank.EnergyOf(item)));
                 else builder.AddLine(Loc.T("battery_grid"));
                 return;
             }

@@ -68,7 +68,13 @@ namespace PSBatteryBank.Core
             if (!restored || !PlayerStore.HasInstance || !ReferenceEquals(session, PlayerStore.Instance)) return false;
             if (!TryInventory(out var items)) return false;
             ready = true;
-            if (Loaded) Absorb(items, false, false);
+            if (Loaded)
+            {
+                // 旧档可能已经把未开箱的容量写进 cap。库存完整后重算，保留已入池的余额。
+                var cells = Cells(items, out int capacity);
+                if (items.Exists(IsBehindLock)) Cap = Math.Max(Pool, capacity);
+                Transfer(cells, capacity, false, false);
+            }
             SaveBalance();
             return true;
         }
@@ -85,7 +91,24 @@ namespace PSBatteryBank.Core
             return cell != null && cell.IsTag("power_source_item") && !CurrentConverterHelper.IsCurrentConverter(cell);
         }
 
-        public static bool IsOwnedPower(GameItem cell) => IsManaged(cell) && GeneralHelper.IsItemEffectivelyOwned(cell);
+        private static bool IsBehindLock(GameItem item)
+        {
+            // 开锁后仍有 LOCKED_CONTAINER_TAG，只有 LOCK_STATUS 的布尔值代表当前状态。
+            return item != null && (item.IsTag(LockHelper.ITEM_BEHIND_LOCK_TAG)
+                || (item.IsTag(LockHelper.LOCKED_CONTAINER_TAG) && item.ReadTagBool(LockHelper.LOCK_STATUS)));
+        }
+
+        public static bool CanAccess(GameItem item)
+        {
+            // 原版只标记箱内第一层。沿用有效所有权的父链，同时检查机器、内袋及外箱。
+            for (var current = item; current != null; current = GraphUtils.FindParentType<GameItem>(current.parentInventory))
+            {
+                if (!GeneralHelper.IsItemOwned(current) || IsBehindLock(current)) return false;
+            }
+            return item != null;
+        }
+
+        public static bool IsOwnedPower(GameItem cell) => IsManaged(cell) && CanAccess(cell);
         public static bool IsHypertech(GameItem cell) => HypertechBatteryHelper.IsHypertechBattery(cell);
         public static bool CanRecharge(GameItem cell) => IsOwnedPower(cell) && !IsHypertech(cell)
             && !PowerHelper.IsDisposablePowerSource(cell) && MaxOf(cell) > 0;
@@ -212,18 +235,30 @@ namespace PSBatteryBank.Core
             {
                 if (machine == null) continue;
                 int demand = Forecast(machine);
-                if (demand <= 0 || !GeneralHelper.IsItemEffectivelyOwned(machine)) continue;
+                if (demand <= 0 || !CanAccess(machine)) continue;
                 var cell = MachineHelper.GetBatterySlot(machine)?.childItem;
                 if (IsOwnedPower(cell)) usage += Need(cell, demand);
             }
             return usage;
         }
 
-        private static void Invalidate()
+        internal static void Invalidate()
         {
             nextCheck = -1;
             lastCheckFrame = -1;
             Meter.Invalidate();
+        }
+
+        internal static void RefreshContainerCapacity()
+        {
+            Invalidate();
+            if (!Loaded || transferring || !TryInventory(out var items)) return;
+            // 解锁只更新可用容量和待收统计。保留原始电量，等下一次正常收电。
+            Cells(items, out int capacity);
+            int updated = Math.Max(Pool, capacity);
+            if (updated == Cap) return;
+            Cap = updated;
+            SaveBalance();
         }
 
         // 查电也会由图标、提示框和读档触发。只允许实际扣电路径转移余电。

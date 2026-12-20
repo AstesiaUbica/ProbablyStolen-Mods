@@ -10,7 +10,7 @@ namespace PSBatteryBank.Core
         public static bool Connected(GameItem item)
         {
             return ReactorHelper.IsReactor(item) && Active
-                && GeneralHelper.IsItemEffectivelyOwned(item) && ReactorHelper.GetMaxEnergy(item) > 0;
+                && Bank.CanAccess(item) && ReactorHelper.GetMaxEnergy(item) > 0;
         }
 
         public static void SetStored(GameItem reactor, int amount)

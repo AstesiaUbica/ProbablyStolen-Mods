@@ -23,7 +23,7 @@
     <Compile Include="Core\*.cs" />
     <Compile Include="Patch\*.cs" />
     <Compile Include="Ui\*.cs" />
-    <None Update="Localization\*.csv;manifest.xml" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Localization\*.csv;manifest.xml;preview.png" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="mscorlib"><HintPath>$(ManagedDir)\mscorlib.dll</HintPath><Private>false</Private></Reference>

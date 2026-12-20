@@ -4,11 +4,15 @@ XXY（AstesiaUbica）为《深空当铺：可能是偷的》制作的模组源�
 
 ## 电力总表 · Shop Power Meter
 
+![电力总表蓝闪电电池封面](BatteryBank/preview.png)
+
 把自己店里的电池接入同一个电网。投影仪需要 50 kJ，槽内电池只剩 49 kJ 时，只要全店储备充足，它就能照常工作。
 
 **[在 Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3854924542)** · [浏览源码](BatteryBank) · [查看版本与兼容性](BatteryBank/manifest.xml)
 
 在游戏的模组菜单中启用并重启。旧档也可以使用。每台设备仍要装一块电池，空电池也能接网。
+
+从 1.1.3 起，买入锁箱后，箱内的电池要等开锁后才会并网。藏在内层箱子或机器里的电池也遵循这条规则。旧版已收取的电量保留在总表中。
 
 | 操作 | 效果 |
 | --- | --- |
@@ -32,11 +36,13 @@ XXY（AstesiaUbica）为《深空当铺：可能是偷的》制作的模组源�
 dotnet build BatteryBank/ProbablyStolenBatteryBank.csproj -c Release "-p:GAMEDIR=D:\SteamLibrary\steamapps\common\Probably Stolen"
 ```
 
-构建完成后，把 `BatteryBank/bin/Release/net472/` 下的 `manifest.xml`、`ProbablyStolenBatteryBank.dll` 和整个 `Localization/` 文件夹复制到游戏目录下的 `Mods/ProbablyStolenBatteryBank/`。本地版本优先于同 ID 的工坊订阅版。要恢复订阅版，请先退出游戏，再将本地版本移出 `Mods/`。
+构建完成后，把 `BatteryBank/bin/Release/net472/` 下的 `manifest.xml`、`ProbablyStolenBatteryBank.dll`、`preview.png` 和整个 `Localization/` 文件夹复制到游戏目录下的 `Mods/ProbablyStolenBatteryBank/`。本地版本优先于同 ID 的工坊订阅版。要恢复订阅版，请先退出游戏，再将本地版本移出 `Mods/`。
 
 ## English
 
 [Shop Power Meter](https://steamcommunity.com/sharedfiles/filedetails/?id=3854924542) lets devices share stored energy across your shop. Keep a battery in each device, even an empty one. Click the lower-left display for daily charts. Double-click the meter for help, collection and removal, or drag it onto a rechargeable cell to reserve energy for trade.
+
+As of 1.1.3, batteries inside purchased crates stay off the grid until you unlock the crates, including batteries in nested containers and machines. Energy collected by earlier versions stays in the meter.
 
 Before disabling the mod, select **Prepare to uninstall**, confirm, finish the day and wait for the game to save. Energy beyond the available storage capacity cannot be returned.
 
